@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@ai-sdk/azure": "^4.0.8",
+    "@vercel/connect": "^0.2.2",
+    "ai": "^7.0.0",
+    "eve": "^0.20.0",
+    "zod": "4.4.3"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0"
+  }
+}
